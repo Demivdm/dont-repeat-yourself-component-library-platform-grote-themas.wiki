@@ -4,5 +4,6 @@ Tijdens dit project ga ik de filter functie toevoegen aan de pagina. Om te begin
 
 **Wat heb ik nodig om de filter te laten werken?**
 
-Data in array vorm?
-Alle werkvormen moeten een tag hebben.
+* Data in array vorm?
+
+* Alle werkvormen moeten een tag hebben.
