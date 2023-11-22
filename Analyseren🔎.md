@@ -7,3 +7,5 @@ Tijdens dit project ga ik de filter functie toevoegen aan de pagina. Om te begin
 * Data in array vorm?
 
 * Alle werkvormen moeten een tag hebben.
+
+* Bedenken op welke fields uit Hygraph er gezocht moet kunnen worden.
